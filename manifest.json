@@ -1,0 +1,27 @@
+{
+  "name": "キョウシツケイジ｜教室掲示をみんなで作る",
+  "short_name": "キョウシツケイジ",
+  "description": "掲示物の種類：学級目標／クラスのきまり（○か条）／係・当番の一覧／時程表／合言葉・スローガン／自由。みんなで決める：テーマを出して、子どもの案を入力（またはQRで子どもの端末から送ってもらう：リンク→返信コード）。似た案はまとめ、シールの数",
+  "id": "/kyoushitsu-keiji/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#65a30d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
